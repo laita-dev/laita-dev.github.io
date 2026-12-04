@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.laitadev.endulink",
+      "sha256_cert_fingerprints": [
+        "DE:9F:1D:D7:80:E4:9B:4D:DF:86:83:D4:54:3D:3C:75:7C:79:6D:0C:93:5E:91:16:7D:1B:B7:F2:09:0A:5C:94",
+        "04:1B:FC:E1:46:F9:16:DE:05:9B:23:32:08:6E:4E:7F:D9:71:90:95:02:70:CC:39:F8:BF:9E:F7:92:C9:12:38",
+        "5F:6A:13:E2:7C:45:71:24:C0:86:3D:1C:06:AA:EE:35:13:73:B3:1E:4A:42:56:0A:55:9B:02:94:F3:3A:9F:5B"
+      ]
+    }
+  }
+]
